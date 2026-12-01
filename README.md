@@ -1,3 +1,11 @@
+<img width="1126" height="703" alt="Screenshot 2026-12-01 215946" src="https://github.com/user-attachments/assets/542d514e-25db-4cb2-bb06-477d3b0f9ddd" />
+<img width="1198" height="718" alt="Screenshot 2026-12-01 215931" src="https://github.com/user-attachments/assets/6df86b95-cfd4-4832-8ffd-f4482826902d" />
+<img width="1004" height="523" alt="Screenshot 2026-12-01 215918" src="https://github.com/user-attachments/assets/14e7532c-79a8-432f-87de-7f2d67b6dd6b" />
+<img width="1134" height="709" alt="Screenshot 2026-12-01 215910" src="https://github.com/user-attachments/assets/8ddeccf7-5294-4d4c-906a-10d75265ae94" />
+<img width="1183" height="705" alt="Screenshot 2026-12-01 215855" src="https://github.com/user-attachments/assets/835e6520-a139-4e60-98d7-701f9dde2886" />
+<img width="1511" height="848" alt="Screenshot 2026-12-01 215406" src="https://github.com/user-attachments/assets/6d589fcc-7c43-415b-b2d3-22d05b1ffc06" />
+<img width="1315" height="594" alt="Screenshot 2026-12-01 212653" src="https://github.com/user-attachments/assets/f8b6aa3d-e02d-4f4e-a3c0-1ca5cad5a29f" />
+<img width="1543" height="825" alt="Screenshot 2026-12-01 210534" src="https://github.com/user-attachments/assets/a2936fda-36af-4022-8147-37052e37d252" />
 # MessGap by DOOMS — Swiggy Campus Preorder Prototype
 
 **Your campus. Your food choices. Your budget.**
